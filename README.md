@@ -4,6 +4,14 @@
 
 Computer vision and 3D sensing research for automated railway infrastructure inspection. This portfolio highlights my work integrating RGB-D camera hardware with Python-based perception and inspection workflows.
 
+## Field deployment
+
+<p align="center">
+  <img src="images/hardware-setup.jpg" alt="Vehicle-mounted RGB-D railway inspection hardware during field testing" width="680">
+</p>
+
+*Railway inspection prototype showing the mounted sensor system and physical integration. Vehicle registration obscured for privacy.*
+
 ## Project overview
 
 Railway ballast provides support to the track structure. Traditional visual inspection can be time-consuming over long sections of track. Our collaborative research investigates how vehicle-mounted RGB-D cameras and computer vision can assist in identifying areas where ballast may be insufficient.
@@ -28,6 +36,21 @@ flowchart LR
 | Depth processing | Analyze the geometry and condition of the track surface |
 | Experimental evaluation | Assess inspection outputs and investigate factors affecting performance |
 
+## Computer vision demonstrations
+
+| Predicted sufficient ballast | Predicted insufficient ballast |
+| --- | --- |
+| ![Tracked sleepers and sufficient ballast prediction](images/ballast-sufficient.jpg) | ![Tracked sleepers and insufficient ballast prediction](images/ballast-insufficient.jpg) |
+| Green overlay: example of a sufficient-ballast prediction | Red overlay: example of an insufficient-ballast prediction |
+
+The frames show oriented sleeper detection and tracking, with the ballast region highlighted between successive sleepers. These are illustrative model outputs, not independently verified ground truth or aggregate performance results.
+
+### RGB-D visualization
+
+![Four-panel display of depth representations, RGB input and ballast prediction overlay](images/rgbd-four-panel.jpg)
+
+*Example inspection workflow combining depth visualization, the RGB input image, and the ballast-condition output.*
+
 ## My contributions
 
 As a Graduate Research Assistant, my work spans hardware, software and experimentation:
@@ -50,7 +73,7 @@ As a Graduate Research Assistant, my work spans hardware, software and experimen
 
 ## Research status
 
-This project is an ongoing collaborative research effort at Marshall University. This public portfolio provides a high-level overview of my contributions. Research source code, detailed algorithms, datasets, model weights, unpublished numerical results and unapproved media are not distributed here.
+This project is an ongoing collaborative research effort at Marshall University. This public portfolio provides a high-level overview of my contributions. Selected research images are included for portfolio demonstration. Research source code, detailed algorithms, datasets, model weights, unpublished numerical results and the full demonstration recording are not distributed here.
 
 ## About me
 
