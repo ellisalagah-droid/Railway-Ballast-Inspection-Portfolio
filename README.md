@@ -2,7 +2,7 @@
 
 **Ellis Alagah | Graduate Research Assistant, Electrical and Computer Engineering | Marshall University**
 
-Computer vision and 3D sensing research for automated railway infrastructure inspection. This portfolio highlights my work integrating RGB-D camera hardware with Python-based perception and inspection workflows.
+Computer vision and RGB-D sensing research for automated railway infrastructure inspection. This portfolio highlights my work integrating RGB-D camera hardware with Python-based perception and inspection workflows.
 
 ## Field deployment
 
@@ -67,7 +67,7 @@ As a Graduate Research Assistant, my work spans hardware, software and experimen
 | --- | --- |
 | Programming | Python |
 | Computer vision | OpenCV, Ultralytics YOLO, oriented bounding boxes |
-| Cameras and 3D sensing | Intel RealSense SDK, RGB-D acquisition, depth processing |
+| Cameras and RGB-D sensing | Intel RealSense SDK, RGB-D acquisition, depth processing |
 | Tracking and perception | Kalman filtering, region-of-interest extraction |
 | Experimental engineering | Hardware configuration, field testing, troubleshooting, data analysis |
 
@@ -77,6 +77,6 @@ This project is an ongoing collaborative research effort at Marshall University.
 
 ## About me
 
-I am a master's student in Electrical and Computer Engineering at Marshall University with research interests in computer vision, robotics, 3D sensing and intelligent systems. I enjoy developing practical solutions that connect software, sensor hardware and real-world engineering applications.
+I am a master's student in Electrical and Computer Engineering at Marshall University with research interests in computer vision, robotics, RGB-D sensing and intelligent systems. I enjoy developing practical solutions that connect software, sensor hardware and real-world engineering applications.
 
 [GitHub profile](https://github.com/ellisalagah-droid)
